@@ -1,0 +1,143 @@
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Thumbnails
+._*
+
+# Files that might appear on external disk
+.Spotlight-V100
+.Trashes
+
+# --- Xcode / iOS / Swift ---
+## User settings
+xcuserdata/
+
+## Xcode build system
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+project.xcworkspace/xcuserdata/
+
+## Build artifacts
+build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.xcframework
+
+## Swift Package Manager
+/.build/
+/Packages/
+Package.resolved
+.swiftpm/
+
+## CocoaPods
+Pods/
+!Podfile
+!Podfile.lock
+
+## Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+## Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+## Simulator/Device
+*.simdevicetype
+*.simruntime
+
+## Misc Xcode
+*.xccheckout
+*.xcscmblueprint
+
+# --- Objective-C / Swift artifacts ---
+*.hmap
+*.ipa
+
+# --- Node / JavaScript / TypeScript ---
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Diagnostic reports
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+build/
+dist/
+.out/
+.next/
+.nuxt/
+.svelte-kit/
+
+# Caches
+.cache/
+.tmp/
+.temp/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Lockfiles (keep one if your team standardizes)
+# Uncomment the one you use and ignore the others, or keep all tracked.
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# --- Images / Assets ---
+*.psd
+*.ai
+*.sketch
+
+# --- Git / LFS ---
+*.orig
+
+# --- Editor / IDE ---
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- React Native / iOS specific (if applicable) ---
+# Uncomment these if using React Native
+# ios/Pods/
+# android/.gradle/
+# android/app/build/
+# *.iml
